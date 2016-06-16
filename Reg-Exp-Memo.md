@@ -14,3 +14,4 @@
 ⇒先行する正規表現の、m 回以上 n 回以下の繰り返しの正規表現と なります。この繰り返しは、可能な限り大きな回数になるようにされます。た とえば、, a{3,5}は三個から五個の'a'の並びにマッチします。
 
 <http://www.kt.rim.or.jp/~kbk/regex/pythonre.html>
+<http://www.geocities.jp/m_hiroi/light/python04.html>
